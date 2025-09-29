@@ -1,7 +1,8 @@
 [project]
 name = "asteroids-pygame"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
+description = "Asteroids game made with pygame"
 requires-python = ">=3.9"
-dependencies = []
+dependencies = [
+    "pygame==2.6.1",
+]
