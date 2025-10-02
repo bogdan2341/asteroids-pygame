@@ -21,7 +21,7 @@ def main():
     Asteroid.containers = (updatable, drawable, asteroids)
     AsteroidField.containers = (updatable)
 
-    Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
+    player = Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
 
     AsteroidField()
 
@@ -44,6 +44,11 @@ def main():
 
         for u in updatable:
             u.update(dt)
+
+        for asteroid in asteroids:
+            if asteroid.check_collision(player):
+                print("Game Over")
+                exit()
 
 
 if __name__ == "__main__":
