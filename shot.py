@@ -15,3 +15,6 @@ class Shot(CircleShape):
             radius=self.radius,
             width=2,
         )
+
+    def update(self, dt: int):
+        self.position += self.velocity * dt
